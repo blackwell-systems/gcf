@@ -1,12 +1,12 @@
-npm=578139
-npm_n8n=830
-npm_proxy=5916
-npm_treesitter=2176
+npm=579772
+npm_n8n=831
+npm_proxy=5931
+npm_treesitter=2178
 pypi=144343
 pypi_proxy=36319
 gh_go=96
 gh_proxy=369
-crates=4128
+crates=4140
 nuget=37018
 jetbrains=?
 vscode=249
