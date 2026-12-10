@@ -2,7 +2,7 @@
 
 ## Chrome DevTools MCP
 
-[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) is the #1 most-starred MCP server on GitHub (48.8K stars). Built by the Google Chrome DevTools team, it exposes browser state (DOM, network, console, performance) to AI coding agents.
+[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) has 61K stars. Built by the Google Chrome DevTools team, it exposes browser state (DOM, network, console, performance) to AI coding agents.
 
 GCF ships as an experimental data format, merged after 11 days and 4 review rounds. The review process required npm provenance attestations (SLSA v1), a refactor from boolean flags to a unified `experimentalDataFormat` enum, optional peer dependency loading with clear error messages, and several other improvements.
 
@@ -22,11 +22,11 @@ GCF ships as an experimental data format, merged after 11 days and 4 review roun
 
 ## OmniRoute
 
-[OmniRoute](https://github.com/cheaper-inference/OmniRoute) is an AI gateway, registry, and proxy that sits between AI clients and model providers, built by [Diego Souza](https://github.com/diegosouzapw). MCP servers, A2A agents, REST/gRPC APIs: everything flows through it with centralized discovery, guardrails, rate limiting, auth, and observability. 80K+ stars.
+[OmniRoute](https://github.com/cheaper-inference/OmniRoute) is an AI gateway, registry, and proxy that sits between AI clients and model providers, built by [Diego Souza](https://github.com/diegosouzapw). MCP servers, A2A agents, REST/gRPC APIs: everything flows through it with centralized discovery, guardrails, rate limiting, auth, and observability. 93K stars.
 
-GCF's generic profile encoder is vendored directly into OmniRoute's headroom compression engine, replacing their custom `omni-tabular` encoder. Zero new dependencies added. This is GCF's first infrastructure-layer integration: a gateway that every request passes through.
+GCF's generic profile encoder is vendored directly into OmniRoute's headroom compression engine, replacing their custom `omni-tabular` encoder. Blackwell Systems wrote the integration to fit OmniRoute's zero-dependency policy, so it added no new dependencies. This is GCF's first infrastructure-layer integration: a gateway that every request passes through.
 
-Because the encoder is vendored source rather than a dependency, every fork of OmniRoute made since it landed (v3.8.29, June 19, 2026) carries GCF as well: 11,000+ forks as of October 2026. Another 50+ standalone projects, copied from OmniRoute's code rather than forked, carry the same encoder, among them [token-saver](https://github.com/Shubham7995/token-saver), a standalone extraction of OmniRoute's compression pipeline, and [omniroute-slim](https://github.com/b3nw/omniroute-slim).
+Because the encoder is vendored source rather than a dependency, every fork of OmniRoute made since it landed (v3.8.29, June 19, 2026) carries GCF as well: 13,798 forks as of December 2026. Another 56 standalone copies, made from OmniRoute's code rather than forked, carry the same encoder, among them [token-saver](https://github.com/Shubham7995/token-saver), a standalone extraction of OmniRoute's compression pipeline, and [omniroute-slim](https://github.com/b3nw/omniroute-slim).
 
 The previous encoder only handled homogeneous arrays with uniform column types. GCF handles heterogeneous arrays, mixed-type columns, and nested objects natively, increasing payload coverage from ~60% to 100%.
 
